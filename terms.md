@@ -1,27 +1,43 @@
-# Echo — Terms of Service
+---
+---
 
-**Last Updated:** December 6, 2026
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Echo | Terms of Service</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <h1>Echo — Terms of Service</h1>
 
-## 1. Acceptance of Terms
-By using Echo, you agree to these Terms and Discord's Terms of Service and Community Guidelines.
+  <p><strong>Last Updated:</strong> December 6, 2026</p>
 
-## 2. Purpose
-Echo is an entertainment bot designed to interact with members and provide AI-powered conversations.
+  <h2>1. Acceptance of Terms</h2>
+  <p>By using Echo, you agree to these Terms and Discord's Terms of Service and Community Guidelines.</p>
 
-## 3. Acceptable Use
-Users must not use the bot to harass, threaten, impersonate, or harm others, or attempt to exploit or disrupt the bot.
+  <h2>2. Purpose</h2>
+  <p>Echo is an entertainment bot designed to interact with members and provide AI-powered conversations.</p>
 
-## 4. AI Responses
-AI-generated responses may be inaccurate or incomplete. Do not rely on them as professional advice.
+  <h2>3. Acceptable Use</h2>
+  <p>Users must not use the bot to harass, threaten, impersonate, or harm others, or attempt to exploit or disrupt the bot.</p>
 
-## 5. Availability
-The bot may occasionally be unavailable due to maintenance, updates, or technical issues.
+  <h2>4. AI Responses</h2>
+  <p>AI-generated responses may be inaccurate or incomplete. Do not rely on them as professional advice.</p>
 
-## 6. Privacy
-Please review our Privacy Policy to understand how information is handled.
+  <h2>5. Availability</h2>
+  <p>The bot may occasionally be unavailable due to maintenance, updates, or technical issues.</p>
 
-## 7. Changes
-These Terms may be updated when features or policies change.
+  <h2>6. Privacy</h2>
+  <p>Please review our <a href="privacy.html">Privacy Policy</a> to understand how information is handled.</p>
 
-## 8. Contact
-For questions, contact the developer through the Forgotten Memory Discord server.
+  <h2>7. Changes</h2>
+  <p>These Terms may be updated when features or policies change.</p>
+
+  <h2>8. Contact</h2>
+  <p>For questions, contact the developer through the Forgotten Memory Discord server.</p>
+
+  <p><a href="index.html">Back to Home</a></p>
+</body>
+</html>
