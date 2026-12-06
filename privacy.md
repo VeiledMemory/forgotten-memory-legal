@@ -1,38 +1,52 @@
-# Echo — Privacy Policy
+---
+---
 
-**Last Updated:** December 6, 2026
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Echo | Privacy Policy</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <h1>Echo — Privacy Policy</h1>
 
-## 1. Introduction
-Echo is an AI-powered Discord bot designed to interact with members and provide entertainment through conversations.
+  <p><strong>Last Updated:</strong> December 6, 2026</p>
 
-## 2. Information We Process
-Echo may process information such as:
-- Discord usernames and user IDs.
-- Server and channel IDs.
-- Messages sent to or processed by the bot.
-- Settings and preferences configured for the bot.
+  <h2>1. Introduction</h2>
+  <p>Echo is an AI-powered Discord bot designed to interact with members and provide entertainment through conversations.</p>
 
-## 3. How Information Is Used
-Information may be used to:
-- Generate AI-powered responses.
-- Maintain conversations.
-- Provide bot features.
-- Improve the bot's functionality.
+  <h2>2. Information We Process</h2>
+  <p>Echo may process information such as:</p>
+  <ul>
+    <li>Discord usernames and user IDs.</li>
+    <li>Server and channel IDs.</li>
+    <li>Messages sent to or processed by the bot.</li>
+    <li>Settings and preferences configured for the bot.</li>
+  </ul>
 
-## 4. Data Storage
-Information may be stored locally or through services required to operate Echo. The exact information retained depends on the bot's configuration.
+  <h2>3. How Information Is Used</h2>
+  <p>Information may be used to generate AI responses, maintain conversations, provide bot features, and improve functionality.</p>
 
-## 5. Third-Party Services
-Echo may use third-party services, including AI providers, to generate responses. Information sent to those services is subject to their respective privacy policies.
+  <h2>4. Data Storage</h2>
+  <p>Information may be stored locally or through services required to operate Echo. The exact information retained depends on the bot's configuration.</p>
 
-## 6. Data Sharing
-Personal information is not intentionally sold. Information may be processed by services necessary to operate the bot.
+  <h2>5. Third-Party Services</h2>
+  <p>Echo may use third-party services, including AI providers, to generate responses. Information sent to those services is subject to their respective privacy policies.</p>
 
-## 7. Data Requests
-Users may contact the developer through the Forgotten Memory Discord server with questions or requests concerning their information.
+  <h2>6. Data Sharing</h2>
+  <p>Personal information is not intentionally sold. Information may be processed by services necessary to operate Echo.</p>
 
-## 8. Policy Changes
-This Privacy Policy may be updated as Echo's features and data practices change.
+  <h2>7. Data Requests</h2>
+  <p>Users may contact the developer through the Forgotten Memory Discord server with questions or requests concerning their information.</p>
 
-## 9. Contact
-For questions about this policy, contact the developer through the Forgotten Memory Discord server.
+  <h2>8. Policy Changes</h2>
+  <p>This Privacy Policy may be updated as Echo's features and data practices change.</p>
+
+  <h2>9. Contact</h2>
+  <p>For questions about this policy, contact the developer through the Forgotten Memory Discord server.</p>
+
+  <p><a href="index.html">Back to Home</a></p>
+</body>
+</html>
